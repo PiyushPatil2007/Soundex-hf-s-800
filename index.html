@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOUNDEX — Music Player HF-S 800</title>
+<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="fx.css?v=7">
+</head>
+<body class="intro">
+<header>
+  <p class="h-name">MUSIC PLAYER<br>HF-S 800</p>
+  <img class="h-dots" src="assets/dots.png" alt="">
+  <button id="rec" aria-pressed="false">● <span>RECORD START</span></button>
+  <img class="h-al" src="assets/arrowl.png" alt="">
+  <a class="logo" href="#hero" aria-label="SOUNDEX, back to top"><img src="assets/logo.png" alt="SOUNDEX"></a>
+  <img class="h-ar" src="assets/arrowr.png" alt="">
+  <p class="h-type">TYPE 1 NORMAL POSITION<img src="assets/stars.png" alt=""></p>
+  <a class="h-buy" href="#buy">BUY NOW</a>
+</header>
+<div class="frame" aria-hidden="true"><svg viewBox="0 0 252 21"><path d="M1 1C24 1 24 20 49 20H203C228 20 228 1 251 1"/></svg></div>
+<picture class="strip"><source media="(max-width:800px)" srcset="assets/strip-m.png"><img src="assets/strip.png" alt="Light, stylish, comfortable"></picture>
+<footer><span class="xx">XX1</span><p>NDFR - 00 NMB 00001 <b></b> 2025 <b></b> TEL N. 800 003 0000<br>IDENTIFICATION NUMBER - 06746HDFGFS634523 64</p><p class="serial">000000003214</p></footer>
+<a class="tab" href="#buy">----BUY NOW----</a>
+
+<div class="loader" aria-hidden="true"></div>
+<div id="intro" aria-hidden="true">
+  <div class="scan">
+    <img src="assets/sketch.webp" alt=""><img class="photo" src="assets/front.webp" alt="">
+  </div>
+  <svg class="flare l" viewBox="0 0 100 800" preserveAspectRatio="none"><path d="M0 0C0 330 20 396 100 400C20 404 0 470 0 800Z"/></svg>
+  <svg class="flare r" viewBox="0 0 100 800" preserveAspectRatio="none"><path d="M0 0C0 330 20 396 100 400C20 404 0 470 0 800Z"/></svg>
+  <output class="pc l">000%</output><output class="pc r">000%</output>
+  <svg class="marks" viewBox="0 0 1504 1128" preserveAspectRatio="none"><g><path d="M40 90H283M40 90V355M100 555H240"/><path class="k" d="M213 87h37v6h-37zM37 205h6v37h-6z"/><circle cx="283" cy="90" r="4"/><circle cx="40" cy="355" r="4"/><path d="M42 896v8M42 912v8M42 928v8" stroke-width="8"/></g><g transform="matrix(-1 0 0 1 1504 0)"><path d="M40 90H283M40 90V355M100 555H240"/><path class="k" d="M213 87h37v6h-37zM37 205h6v37h-6z"/><circle cx="283" cy="90" r="4"/><circle cx="40" cy="355" r="4"/><path d="M42 896v8M42 912v8M42 928v8" stroke-width="8"/></g><text x="220" y="118">78.3</text><text x="1228" y="115">99.2</text><text x="53" y="180">16,053.01</text><text x="1362" y="276">16,379.75</text></svg>
+  <div class="wipe"></div>
+</div>
+
+<main>
+<section id="hero">
+  <div class="stage">
+    <div class="marquee words" aria-hidden="true"></div>
+    <div class="product"><img src="assets/player.webp" alt="Transparent HF-S 800 cassette player with a neon green tape"></div>
+  </div>
+</section>
+<section id="wave" aria-label="Audio waveform">
+  <div class="stage"><canvas></canvas><div class="info"><span id="time">00:00:00</span><i>REC</i><br><br>mp3 ● 320kb <b>▶</b></div></div>
+</section>
+<section id="beat">
+  <div class="stage">
+    <h2 class="sr">Unleash the beat</h2>
+    <canvas></canvas>
+    <div class="marquee words" aria-hidden="true"></div>
+    <div class="product"><img src="assets/player.webp" alt=""></div>
+  </div>
+</section>
+<section id="parts" aria-label="Exploded view">
+  <div class="stage">
+  <svg viewBox="0 0 1504 1128" role="img" aria-label="Exploded view: upper lid, cassette, power and processor, lower body">
+    <g class="rig">
+    <clipPath id="well"><path d="M0 0H1504V790H975L748 868L525 745H0Z"/></clipPath>
+    <path class="guides" d="M640 390V800M868 420V800"/>
+    <g class="part" data-y="0" data-e="0" data-a="0.1" data-r="0" data-d="0"><image href="assets/base.webp?v=7" x="500" y="250" width="500" height="700"/></g>
+    <g class="inner" clip-path="url(#well)">
+    <g class="part" data-y="55" data-e="0" data-a="0.2" data-r="-1" data-d="3"><image href="assets/board.webp?v=7" x="500" y="250" width="500" height="700"/></g>
+    <g class="part" data-y="140" data-e="0" data-a="0.13" data-r="0.8" data-d="5"><image href="assets/deck.webp?v=7" x="500" y="250" width="500" height="700"/></g>
+    <g class="part" data-y="140" data-e="-22" data-a="0.24" data-r="0.8" data-d="8"><image href="assets/mech.webp?v=7" x="500" y="250" width="500" height="700"/></g>
+    <g class="part" data-y="260" data-e="0" data-a="0.07" data-r="-1.4" data-d="10"><image href="assets/tape.webp?v=7" x="500" y="250" width="500" height="700"/></g>
+    </g>
+    <g class="part" data-y="388" data-e="0" data-a="0" data-r="1.2" data-d="14"><image href="assets/lid.webp?v=7" x="500" y="250" width="500" height="700"/></g>
+    <g class="notes">
+      <g class="note"><path pathLength="1" d="M955 352V330H982"/><g class="pt"><circle cx="955" cy="352" r="5"/><circle cx="982" cy="330" r="5"/></g><text x="1001" y="337" textLength="108">THE UPPER LID</text></g>
+      <g class="note"><path pathLength="1" d="M527 620V708M527 687H500"/><g class="pt"><circle cx="527" cy="620" r="5"/><circle cx="527" cy="708" r="5"/><circle cx="500" cy="687" r="5"/></g><text x="480" y="693" text-anchor="end" textLength="179">POWER AND PROCESSOR</text></g>
+      <g class="note"><path pathLength="1" d="M967 872V893H994"/><g class="pt"><circle cx="967" cy="872" r="5"/><circle cx="994" cy="893" r="5"/></g><text x="1013" y="899" textLength="222">THE LOWER PART OF THE BODY</text></g>
+      </g>
+    </g>
+  </svg>
+  </div>
+</section>
+<section id="buy">
+  <div class="stage">
+    <h2 class="sr">Buy now</h2>
+    <div class="marquee poster" aria-hidden="true"></div>
+    <canvas></canvas>
+    <button id="order" aria-label="Buy the HF-S 800"></button>
+  </div>
+</section>
+</main>
+
+<dialog id="shop"><p>The HF-S 800 store link has not been set up yet. No order or payment has been made.</p><form method="dialog"><button>Close</button></form></dialog>
+<script src="fx.js?v=7"></script>
+<script src="assets/three.min.js"></script>
+<script src="assets/textures.js"></script>
+<script src="product3d.js?v=7"></script>
+<script src="script.js?v=7"></script>
+</body>
+</html>
